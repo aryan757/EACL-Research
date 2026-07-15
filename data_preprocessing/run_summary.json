@@ -1,0 +1,44 @@
+[
+  {
+    "pair": "English-Assamese",
+    "rows": 30,
+    "kept": 2,
+    "dropped": 28,
+    "threshold": 3
+  },
+  {
+    "pair": "English-Manipuri",
+    "rows": 30,
+    "kept": 7,
+    "dropped": 23,
+    "threshold": 3
+  },
+  {
+    "pair": "English-Khasi",
+    "rows": 30,
+    "kept": 10,
+    "dropped": 20,
+    "threshold": 3
+  },
+  {
+    "pair": "English-Meitei-Mayek",
+    "rows": 30,
+    "kept": 8,
+    "dropped": 22,
+    "threshold": 3
+  },
+  {
+    "pair": "English-Mizo",
+    "rows": 30,
+    "kept": 1,
+    "dropped": 29,
+    "threshold": 3
+  },
+  {
+    "pair": "English-Nyishi",
+    "rows": 30,
+    "kept": 2,
+    "dropped": 28,
+    "threshold": 3
+  }
+]

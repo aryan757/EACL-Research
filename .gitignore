@@ -1,0 +1,16 @@
+# secrets — never commit
+.env
+*.env
+.env.*
+
+# python
+.venv/
+__pycache__/
+*.pyc
+
+# os / editor / tooling
+.DS_Store
+.claude/
+
+# raw licensed corpus (large; redistribute only if the WMT26 license permits)
+indic_script_data/

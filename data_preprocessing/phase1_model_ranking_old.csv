@@ -1,0 +1,5 @@
+model,simple_mean,weighted_mean,total_pairs
+gemma,0.5691,0.5597,30.0
+qwen,0.5376,0.5131,30.0
+mistral,0.5308,0.5106,30.0
+llama,0.4913,0.4562,30.0

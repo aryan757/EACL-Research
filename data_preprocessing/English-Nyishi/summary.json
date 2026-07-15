@@ -1,0 +1,7 @@
+{
+  "pair": "English-Nyishi",
+  "rows": 30,
+  "kept": 2,
+  "dropped": 28,
+  "threshold": 3
+}

@@ -1,0 +1,7 @@
+{
+  "pair": "English-Khasi",
+  "rows": 30,
+  "kept": 10,
+  "dropped": 20,
+  "threshold": 3
+}
